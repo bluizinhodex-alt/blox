@@ -1,0 +1,6 @@
+{
+  "name": "Papo",
+  "description": "Aplicativo de bate-papo em tempo real para conversar com amigos, criar grupos e gerenciar amizades.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

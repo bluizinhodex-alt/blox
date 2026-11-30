@@ -1,0 +1,90 @@
+<resources>
+    <string name="app_name">Papo</string>
+
+    <!-- Auth Screen -->
+    <string name="auth_headline">Converse com seus amigos em tempo real</string>
+    <string name="auth_subheadline">Mensagens rápidas, grupos com código de convite e conexões diretas com quem importa.</string>
+    <string name="auth_google_button">Entrar com o Google</string>
+    <string name="auth_feature_realtime">Papo instantâneo</string>
+    <string name="auth_feature_groups">Grupos por convite</string>
+    <string name="auth_feature_friends">Código de amigo</string>
+    <string name="auth_error_cancelled">Login cancelado. Selecione uma conta Google para continuar.</string>
+
+    <!-- Navigation -->
+    <string name="nav_chats">Conversas</string>
+    <string name="nav_friends">Amigos</string>
+    <string name="nav_profile">Perfil</string>
+
+    <!-- Chats List -->
+    <string name="chats_title">Conversas</string>
+    <string name="chats_search_hint">Buscar conversas ou amigos…</string>
+    <string name="chats_quick_friends">Amigos</string>
+    <string name="chats_empty_title">Nenhuma conversa ainda</string>
+    <string name="chats_empty_subtitle">Adicione um amigo pelo código ou crie um grupo para começar a papear!</string>
+    <string name="chats_new_group">Novo grupo</string>
+    <string name="chats_join_group">Entrar por código</string>
+    <string name="chats_group_badge">Grupo</string>
+    <string name="chats_you_prefix">Você: </string>
+
+    <!-- Friends Screen -->
+    <string name="friends_title">Amigos</string>
+    <string name="friends_my_code_label">Seu código de amigo</string>
+    <string name="friends_copy_code">Copiar</string>
+    <string name="friends_share_code">Convidar</string>
+    <string name="friends_code_copied">Código copiado!</string>
+    <string name="friends_add_title">Adicionar amigo</string>
+    <string name="friends_add_hint">Digite o código do amigo (ex: A1B2C3)</string>
+    <string name="friends_add_button">Enviar pedido</string>
+    <string name="friends_requests_received">Pedidos recebidos</string>
+    <string name="friends_requests_sent">Pedidos enviados</string>
+    <string name="friends_accept">Aceitar</string>
+    <string name="friends_decline">Recusar</string>
+    <string name="friends_pending_label">Aguardando</string>
+    <string name="friends_list_title">Seus amigos</string>
+    <string name="friends_empty_title">Sua roda ainda está vazia</string>
+    <string name="friends_empty_subtitle">Compartilhe seu código de amigo ou digite o código de alguém para iniciar uma conversa.</string>
+    <string name="friends_chat_action">Conversar</string>
+
+    <!-- Chat Detail -->
+    <string name="chat_message_hint">Escreva uma mensagem…</string>
+    <string name="chat_send_cd">Enviar mensagem</string>
+    <string name="chat_back_cd">Voltar</string>
+    <string name="chat_online">Online agora</string>
+    <string name="chat_offline">Offline</string>
+    <string name="chat_members_count">%1$d participantes</string>
+    <string name="chat_invite_code_chip">Convite: %1$s</string>
+    <string name="chat_empty_messages">Diga um oi! Esta conversa está pronta.</string>
+    <string name="chat_replying_to">Respondendo a %1$s</string>
+    <string name="chat_editing_message">Editando mensagem</string>
+    <string name="chat_cancel_cd">Cancelar</string>
+    <string name="chat_action_reply">Responder</string>
+    <string name="chat_action_edit">Editar</string>
+    <string name="chat_action_delete">Apagar</string>
+    <string name="chat_leave_group">Sair do grupo</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_create_group_title">Criar novo grupo</string>
+    <string name="dialog_group_name_label">Nome do grupo</string>
+    <string name="dialog_group_name_hint">Ex: Galera do Fim de Semana</string>
+    <string name="dialog_select_friends">Selecionar amigos (opcional)</string>
+    <string name="dialog_create_button">Criar grupo</string>
+    <string name="dialog_join_group_title">Entrar em um grupo</string>
+    <string name="dialog_join_group_hint">Código do convite</string>
+    <string name="dialog_join_button">Entrar</string>
+    <string name="dialog_cancel">Cancelar</string>
+    <string name="dialog_save">Salvar</string>
+
+    <!-- Profile Screen -->
+    <string name="profile_title">Meu Perfil</string>
+    <string name="profile_edit">Editar perfil</string>
+    <string name="profile_display_name">Nome de exibição</string>
+    <string name="profile_bio">Recado</string>
+    <string name="profile_bio_default">Disponível no Papo 👋</string>
+    <string name="profile_status_online">Mostrar como online</string>
+    <string name="profile_sign_out">Sair da conta</string>
+    <string name="profile_share_message">Ei! Me adiciona no Papo usando meu código de amigo: %1$s</string>
+
+    <!-- Errors & Feedback -->
+    <string name="error_generic">Algo deu errado. Tente novamente.</string>
+    <string name="retry">Tentar novamente</string>
+</resources>
